@@ -61,6 +61,12 @@
 
 `免费 Token 领取` `新人福利` `免费 API` `免费 token` `免费额度` `白嫖 API` `免费大模型` `新手福利` `API 中转` `DeepSeek` `通义千问` `Kimi` `大模型 API 注册`
 
+## 相关导航
+
+- [free-ai-token-guide](https://github.com/wkbnc/free-ai-token-guide) — 免费 AI Token 领取与使用指南
+- [awesome-redteam-toolkit](https://github.com/wkbnc/awesome-redteam-toolkit) — 红队攻防工具集导航
+- [个人主页](https://github.com/wkbnc) · [导航站](https://wkbnc.github.io/)
+
 ## 国内用户接入 Tuomi Token
 
 ```bash
